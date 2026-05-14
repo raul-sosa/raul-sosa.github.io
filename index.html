@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raúl Sosa | Software Engineer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portafolio profesional de Raúl Fernando Sosa Ortiz. Ingeniero de Software enfocado en experiencias web, sistemas robustos y Godot.">
+    <meta name="keywords" content="Raúl Fernando Sosa Ortiz, Software Engineer, Portfolio, Godot, Web Design, Game Dev, Devlog">
+    <meta property="og:title" content="Raúl Sosa | Software Engineer">
+    <meta property="og:description" content="Explora mis proyectos, experimentos y el proceso de desarrollo de mis aplicaciones.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@0.410.0/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="profile-section fade-in">
+                <!-- Fallback SVG icon if profile.png doesn't exist yet -->
+                <img src="assets/profile.png" alt="Raúl Sosa" class="profile-img" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTFhMWFhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDJhNSA1IDAgMSAwIDAgMTAgNSA1IDAgMCAwIDAtMTB6Ii8+PHBhdGggZD0iTTIwLjU5IDIyQzIwLjI1IDE4LjU4IDE3LjExIDE2IDEyIDE2cy04LjI1IDIuNTgtOC41OSA2Ii8+PC9zdmc+'">
+                <h1 class="profile-name">Raúl Sosa</h1>
+                <p class="profile-role">Software Engineer</p>
+                <p class="profile-bio" data-i18n="bio">Desarrollador enfocado en crear experiencias digitales premium y software escalable.</p>
+            </div>
+            
+            <nav class="nav-menu fade-in" style="transition-delay: 0.1s;">
+                <a href="#hero" class="nav-link active"><i data-lucide="terminal"></i> <span data-i18n="nav_inicio">Inicio</span></a>
+                <a href="#proyectos" class="nav-link"><i data-lucide="code-xml"></i> <span data-i18n="nav_proyectos">Proyectos</span></a>
+                <a href="#devlog" class="nav-link"><i data-lucide="video"></i> <span data-i18n="nav_devlog">Devlog</span></a>
+                <a href="privacy.html" class="nav-link"><i data-lucide="shield-check"></i> <span data-i18n="nav_legal">Legal (Privacy/Terms)</span></a>
+            </nav>
+            
+            <div class="sidebar-footer fade-in" style="transition-delay: 0.2s;">
+                <div class="social-icons">
+                    <a href="https://github.com/raul-sosa" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://www.linkedin.com/in/raúl-fernando-sosa-35303633a/" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://www.instagram.com/raulf.exe/?hl=es" target="_blank" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                </div>
+                <!-- Interactive Language Toggle -->
+                <div class="lang-toggle">
+                    <button class="lang-btn active" onclick="setLang('es', this)">ES</button>
+                    <span>/</span>
+                    <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Terminal Hero Section -->
+            <section id="hero" class="section fade-in">
+                <div class="terminal-box">
+                    <div class="terminal-header">
+                        <div class="terminal-dot dot-red"></div>
+                        <div class="terminal-dot dot-yellow"></div>
+                        <div class="terminal-dot dot-green"></div>
+                        <span class="terminal-title">guest@raul-sosa: ~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="prompt">guest@raul-sosa:~$</span> <span class="typewriter-text">cat about_me.txt</span></p>
+                        <br>
+                        <p data-i18n="hero_text">> Hola, me llamo Raúl y soy ingeniero de software.</p>
+                        <p data-i18n="hero_subtext">> Me especializo en crear interfaces elegantes, sistemas robustos y videojuegos (Godot).</p>
+                        <br>
+                        <p><span class="prompt">guest@raul-sosa:~$</span> <span class="cursor"></span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="proyectos" class="section fade-in">
+                <div class="section-header">
+                    <i data-lucide="folder-git-2" style="width: 32px; height: 32px; color: var(--accent-primary);"></i>
+                    <h2 class="section-title" data-i18n="projects_title">Proyectos Destacados</h2>
+                </div>
+                
+                <div class="card-grid">
+                    <!-- Project 1 -->
+                    <article class="tech-card">
+                        <div class="card-header">
+                            <i data-lucide="gamepad-2" class="card-icon"></i>
+                            <a href="#" style="color: var(--text-muted);"><i data-lucide="github" style="width: 20px;"></i></a>
+                        </div>
+                        <h3 class="card-title">Kage No Hikari</h3>
+                        <p class="card-desc" data-i18n="proj1_desc">Juego con mecánicas de curación, sistema de puntajes y shaders estéticos personalizados.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Godot</span>
+                            <span class="tech-tag">GDScript</span>
+                            <span class="tech-tag">Shaders</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#"><i data-lucide="external-link" style="width: 16px;"></i> <span data-i18n="btn_more">Ver Más</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="tech-card">
+                        <div class="card-header">
+                            <i data-lucide="smartphone" class="card-icon"></i>
+                            <a href="#" style="color: var(--text-muted);"><i data-lucide="github" style="width: 20px;"></i></a>
+                        </div>
+                        <h3 class="card-title">V-Alarm</h3>
+                        <p class="card-desc" data-i18n="proj2_desc">Aplicación Android con alarmas personalizadas a pantalla completa y gestión de audio.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">Java/Kotlin</span>
+                            <span class="tech-tag">UX/UI</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="tech-card">
+                        <div class="card-header">
+                            <i data-lucide="layout-grid" class="card-icon"></i>
+                            <a href="#" style="color: var(--text-muted);"><i data-lucide="github" style="width: 20px;"></i></a>
+                        </div>
+                        <h3 class="card-title">Retro Pokedex</h3>
+                        <p class="card-desc" data-i18n="proj3_desc">Aplicación estilo pixel art conectada a PokeApi con controles D-Pad interactivos.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Web API</span>
+                            <span class="tech-tag">CSS Art</span>
+                            <span class="tech-tag">JS</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Devlog Section -->
+            <section id="devlog" class="section fade-in">
+                <div class="section-header">
+                    <i data-lucide="terminal-square" style="width: 32px; height: 32px; color: var(--accent-primary);"></i>
+                    <h2 class="section-title" data-i18n="devlog_title">Diario de Desarrollo</h2>
+                </div>
+                
+                <div class="card-grid">
+                    <article class="tech-card">
+                        <div class="video-wrapper">
+                            <!-- Youtube iframe goes here -->
+                            <i data-lucide="youtube" style="width: 48px; height: 48px;"></i>
+                        </div>
+                        <h3 class="card-title">El origen de Kage No Hikari</h3>
+                        <p class="card-desc" data-i18n="dev1_desc">Cómo empecé a desarrollar mi primer juego en Godot y los retos técnicos.</p>
+                        <div class="card-links">
+                            <a href="#"><i data-lucide="play-circle" style="width: 16px;"></i> <span data-i18n="btn_video">Ver Video</span></a>
+                        </div>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="video-wrapper">
+                            <i data-lucide="youtube" style="width: 48px; height: 48px;"></i>
+                        </div>
+                        <h3 class="card-title">Optimización de Shaders</h3>
+                        <p class="card-desc" data-i18n="dev2_desc">Mejorando el rendimiento visual sin sacrificar la estética en Godot.</p>
+                        <div class="card-links">
+                            <a href="#"><i data-lucide="play-circle" style="width: 16px;"></i> <span data-i18n="btn_video">Ver Video</span></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Footer Area -->
+            <footer style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font-size: 0.85rem; text-align: center;">
+                <p>&copy; 2026 Raúl Fernando Sosa Ortiz. Todos los derechos reservados.</p>
+                <div style="margin-top: 10px; display: flex; justify-content: center; gap: 15px;">
+                    <a href="privacy.html" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--text-muted)'" data-i18n="nav_legal">Privacidad</a>
+                    <a href="terms.html" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--text-muted)'" data-i18n="nav_terms">Términos y Condiciones</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
